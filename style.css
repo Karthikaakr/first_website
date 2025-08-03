@@ -1,0 +1,67 @@
+*{
+    margin:0;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top:0;
+    z-index: 1000;
+    box-shadow: 20px 20px 20px rgba(223, 1, 1, 0.1);
+}
+.name{
+    text-align: left;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    /* display: flex;
+    justify-content:center; */
+  
+}
+/* section2 */
+.align{
+    padding: 60px;
+}
+.sec2{
+    background-color:beige;
+    color:black;   
+}
+/* footer */
+footer{
+    background-color: black;
+    text-align: center;
+    padding: 5px;
+    color: cornsilk;
+}
+/* about */
+.card-section {
+    background-color: #f0f0f0;
+    padding: 80px 0;
+    min-height: 100vh;
+}
+
+.custom-card {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.custom-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #007bff;
+}
